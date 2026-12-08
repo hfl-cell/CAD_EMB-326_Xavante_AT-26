@@ -1,1 +1,15 @@
+# PDFs 3D
 *.pdf binary
+
+# Arquivos nativos do eDrawings
+*.eprt binary
+*.easm binary
+*.edrw binary
+*.eprtx binary
+*.easmx binary
+*.edrwx binary
+
+# Arquivos nativos do SOLIDWORKS
+*.sldprt binary
+*.sldasm binary
+*.slddrw binary
