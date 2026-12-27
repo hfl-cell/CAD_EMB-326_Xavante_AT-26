@@ -14,16 +14,20 @@ Simplified three-dimensional CAD model of the EMB-326 Xavante (AT-26) aircraft, 
      * Wingspan: ~10160 mm
      * Total height: ~3100 mm
   * **Components:**
-     * fuselage
-     * jet engine
-     * empennage
-     * wings
-     * canopy
-     * movable surfaces
+    * **Fuselage:** Semi-monocoque internal structure featuring formers/bulkheads and T-section stringers/longerons (vigas em T).
+    * **Powerplant:** Jet engine.
+
+    * **Empennage (Tail Section):**
+
+      * **Horizontal Stabilizer:** Rectangular planform torsion-box structure with rounded tips, featuring a NACA 0012 airfoil profile and equipped with elevators.
+      * **Vertical Stabilizer (Fin):** Aft-swept torsion-box structure with 34° leading-edge sweep and a rounded tip, utilizing a NACA 0009 airfoil profile and equipped with a rudder.
+
+    * **Wings:** Torsion-box structure with a 10-degree leading-edge sweep, 0° dihedral and aerodynamic washout transitioning from a NACA 64.114a08 root airfoil to a NACA64.212a08 tip airfoil, equipped with ailerons, flaps, and tip tanks.
+    * **Canopy:** Canopy assembly featuring an integrated windshield (para-brisa).
 
 ## ⚠️ **Observations:**
 
-  * This is an illustrative, simplified, and educational CAD model, useful for additive manufacturing and basic CFD (computational fluid dynamics) and FEA (finite element analysis) simulations. It is not designed for manufacturing purposes or industrial applications.
+  * This is an illustrative, simplified, and educational CAD model, useful for additive manufacturing, CFD (computational fluid dynamics) or FEA (finite element analysis) simulations. It is not designed for manufacturing purposes or industrial applications.
 
 ## 📁 **Files & Structure*:*
 
