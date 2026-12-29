@@ -1,7 +1,7 @@
 # ✈️ **CAD EMB-326 Xavante (AT-26)**
 Simplified three-dimensional CAD model of the EMB-326 Xavante (AT-26) aircraft, featuring both external and internal structures.
 
-<img width="964" height="760" alt="img8" src="https://github.com/user-attachments/assets/7c13e19f-2516-4e25-8169-cbbc9f4f59fa" />
+https://github.com/user-attachments/assets/ea232c2d-bfbb-46a9-8841-2d26b38d2e89
 
 
 ## ⚙️ **Specifications:**
